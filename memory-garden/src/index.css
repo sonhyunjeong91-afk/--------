@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+body {
+  background-color: #FDFCF0;
+  color: #333333;
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', sans-serif;
+  line-height: 1.6;
+  word-break: keep-all; /* Prevent awkward word breaks for Korean */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Ensure buttons and inputs are always easy to tap */
+button, input, textarea {
+  touch-action: manipulation;
+}
+
+/* Custom scrollbar for better visibility if needed, but keeping it native is usually better for seniors */
